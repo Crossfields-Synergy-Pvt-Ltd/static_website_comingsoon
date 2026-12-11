@@ -63,6 +63,15 @@
     .pillar h3 { font:600 1.18rem 'Space Grotesk',sans-serif; margin:0 0 10px; }
     .pillar p { color:var(--muted); line-height:1.55; font-size:.92rem; margin:0; }
     footer { border-top:1px solid var(--line); padding:25px 0 35px; color:#769084; display:flex; justify-content:space-between; font-size:.8rem; }
+    /* Minimal launch mode: the atmosphere carries the story. */
+    .status, .eyebrow, .intro, .signup, .form-note, .energy-card, .section, footer { display:none !important; }
+    .hero { min-height:calc(100vh - 86px); display:grid; grid-template-columns:1fr; gap:0; padding:0; position:relative; }
+    .hero > div:first-child { position:relative; z-index:2; display:grid; place-items:center; text-align:center; }
+    .hero h1 { margin:0; max-width:none; }
+    .visual { position:absolute; inset:0; min-height:0; pointer-events:none; }
+    .halo { width:min(560px,90vw); }
+    .orbit { width:min(560px,82vw); }
+    .orbit.two { width:min(430px,64vw); }
     @media (max-width:800px) { .hero { grid-template-columns:1fr; gap:20px; padding-top:42px; } .visual { min-height:400px; order:-1; } .visual .energy-card { transform:rotate(3deg) scale(.86); } .halo { width:380px; } .section-head { display:block; } .section-head p { margin-top:18px; } }
     @media (max-width:560px) { .wrap { width:min(100% - 32px,1120px); } header { padding-top:20px; } .status { font-size:.66rem; } h1 { font-size:clamp(3.5rem,17vw,5.5rem); } .signup { display:block; background:transparent; border:0; padding:0; } .signup input, .signup button { width:100%; border:1px solid var(--line); border-radius:11px; background:rgba(7,19,18,.62); margin-bottom:9px; } .signup button { background:var(--mint); border-color:var(--mint); } .pillars { grid-template-columns:1fr; } footer { display:block; line-height:2; } }
   </style>
@@ -70,7 +79,7 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="brand"><span class="brand-mark"><span>↗</span></span> CROSSFIELDS SYNERGY</div>
+      <div class="brand"><span class="brand-mark"><span>↗</span></span> CROSSFIELDS SYNERGY PVT LTD</div>
       <div class="status"><i></i> Building what’s next</div>
     </header>
 
@@ -78,7 +87,7 @@
       <section class="hero" aria-labelledby="hero-title">
         <div>
           <div class="eyebrow">Something bright is on the horizon</div>
-          <h1 id="hero-title">A new energy is <em>coming soon.</em></h1>
+          <h1 id="hero-title"><em>Coming</em> Soon</h1>
           <p class="intro">Crossfields Synergy Pvt Ltd is getting ready to reveal what’s next. Stay close — the wait will be worth it.</p>
           <form class="signup" id="signup-form">
             <label class="sr-only" for="email">Email address</label>
