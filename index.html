@@ -3,132 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071312">
-  <meta name="description" content="Crossfields Synergy Pvt Ltd — something bright is coming soon.">
-  <title>Crossfields Synergy Pvt Ltd — Coming Soon</title>
+  <meta name="description" content="Crossfields Synergy Pvt Ltd — Engineering Technology. Enabling Progress.">
+  <title>Crossfields Synergy Pvt Ltd | Engineering Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-
-    :root { --ink:#f1f7ef; --muted:#a8bbb0; --line:rgba(210,236,218,.16); --mint:#b6f36b; --aqua:#69e4cc; --dark:#071312; --panel:rgba(17,38,30,.74); }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; color:var(--ink); background:var(--dark); font-family:'DM Sans',sans-serif; min-width:320px; }
-    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
-    body:before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.21; background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:58px 58px; mask-image:linear-gradient(to bottom,black,transparent 88%); }
-    .wrap { width:min(1120px, calc(100% - 48px)); margin:auto; }
-    header { padding:28px 0; position:relative; z-index:2; display:flex; justify-content:space-between; align-items:center; }
-    .brand { display:flex; gap:10px; align-items:center; font:700 1.05rem 'Space Grotesk',sans-serif; letter-spacing:.09em; }
-    .brand-mark { display:grid; place-items:center; width:30px; height:30px; border:1px solid var(--mint); border-radius:8px; color:var(--mint); font-size:17px; transform:rotate(45deg); }
-    .brand-mark span { transform:rotate(-45deg); }
-    .status { color:var(--muted); font-size:.76rem; letter-spacing:.14em; text-transform:uppercase; display:flex; align-items:center; gap:8px; }
-    .status i { width:7px; height:7px; border-radius:50%; background:var(--mint); box-shadow:0 0 14px var(--mint); }
-    main { position:relative; z-index:1; }
-    .hero { min-height:calc(100vh - 86px); display:grid; grid-template-columns:1.03fr .97fr; align-items:center; gap:70px; padding:48px 0 108px; }
-    .eyebrow { color:var(--mint); letter-spacing:.18em; text-transform:uppercase; font-size:.76rem; font-weight:700; display:flex; align-items:center; gap:10px; }
-    .eyebrow:before { content:""; width:32px; height:1px; background:var(--mint); }
-    h1 { font:600 clamp(3.6rem,7.5vw,6.9rem)/.93 'Space Grotesk',sans-serif; letter-spacing:-.075em; margin:22px 0 28px; max-width:720px; }
-    h1 em { color:var(--mint); font-style:normal; }
-    .intro { max-width:515px; color:var(--muted); font-size:1.1rem; line-height:1.7; margin-bottom:34px; }
-    .signup { display:flex; max-width:470px; padding:5px; border:1px solid var(--line); background:rgba(7,19,18,.62); border-radius:14px; }
-    .signup input { flex:1; min-width:0; border:0; outline:0; color:var(--ink); background:transparent; padding:12px 14px; font:inherit; }
-    .signup input::placeholder { color:#769084; }
-    button { cursor:pointer; border:0; border-radius:10px; padding:13px 20px; color:#0a1a13; background:var(--mint); font:700 .92rem 'DM Sans',sans-serif; transition:transform .2s, background .2s; }
-    button:hover { transform:translateY(-2px); background:#d2ff96; }
-    .form-note { color:#769084; font-size:.78rem; margin:12px 2px 0; min-height:18px; }
-    .visual { position:relative; min-height:500px; display:grid; place-items:center; }
-    .halo { position:absolute; width:min(480px,90vw); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 38% 34%,rgba(182,243,107,.32),transparent 34%), radial-gradient(circle,rgba(83,218,174,.16),transparent 60%); filter:blur(2px); }
-    .orbit { position:absolute; width:430px; height:180px; border:1px solid rgba(182,243,107,.33); border-radius:50%; transform:rotate(-27deg); box-shadow:0 0 45px rgba(182,243,107,.07); }
-    .orbit.two { width:360px; height:360px; transform:rotate(40deg); border-color:rgba(105,228,204,.22); }
-    .orb-dot { position:absolute; width:12px; height:12px; background:var(--mint); border-radius:50%; box-shadow:0 0 22px 5px rgba(182,243,107,.65); top:18%; right:20%; }
-    .orb-dot.two { width:8px; height:8px; top:auto; right:auto; bottom:22%; left:15%; background:var(--aqua); box-shadow:0 0 19px 4px rgba(105,228,204,.55); }
-    .energy-card { position:relative; width:min(355px,80vw); padding:27px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(145deg,rgba(34,70,54,.84),rgba(10,27,22,.89)); box-shadow:0 25px 70px rgba(0,0,0,.28); transform:rotate(4deg); }
-    .card-top { display:flex; justify-content:space-between; color:var(--muted); font-size:.73rem; letter-spacing:.12em; text-transform:uppercase; }
-    .pulse { height:132px; position:relative; margin:24px 0 18px; overflow:hidden; border-bottom:1px solid rgba(182,243,107,.24); }
-    .pulse svg { width:100%; height:100%; overflow:visible; }
-    .pulse path { fill:none; stroke:var(--mint); stroke-width:2.5; stroke-linecap:round; filter:drop-shadow(0 0 8px rgba(182,243,107,.7)); stroke-dasharray:450; animation:dash 4s linear infinite; }
-    @keyframes dash { from{stroke-dashoffset:450} to{stroke-dashoffset:0} }
-    .card-reading { display:flex; align-items:end; justify-content:space-between; }
-    .reading { font:600 2.3rem 'Space Grotesk',sans-serif; letter-spacing:-.06em; }
-    .reading small { color:var(--muted); font:400 .78rem 'DM Sans',sans-serif; letter-spacing:0; }
-    .live { color:var(--mint); font-size:.75rem; display:flex; gap:7px; align-items:center; }
-    .live b { width:6px; height:6px; background:var(--mint); border-radius:50%; }
-    .section { border-top:1px solid var(--line); padding:84px 0 106px; }
-    .section-head { display:flex; justify-content:space-between; gap:40px; align-items:end; margin-bottom:40px; }
-    h2 { font:600 clamp(2rem,4vw,3.3rem)/1.05 'Space Grotesk',sans-serif; letter-spacing:-.06em; margin:0; max-width:540px; }
-    .section-head p { color:var(--muted); line-height:1.65; max-width:360px; margin:0; }
-    .pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .pillar { padding:25px; min-height:214px; border:1px solid var(--line); background:rgba(16,36,29,.52); border-radius:18px; transition:border-color .25s, transform .25s; }
-    .pillar:hover { transform:translateY(-5px); border-color:rgba(182,243,107,.6); }
-    .icon { display:grid; place-items:center; width:42px; height:42px; border-radius:12px; color:var(--mint); background:rgba(182,243,107,.1); font-size:1.3rem; margin-bottom:30px; }
-    .pillar h3 { font:600 1.18rem 'Space Grotesk',sans-serif; margin:0 0 10px; }
-    .pillar p { color:var(--muted); line-height:1.55; font-size:.92rem; margin:0; }
-    footer { border-top:1px solid var(--line); padding:25px 0 35px; color:#769084; display:flex; justify-content:space-between; font-size:.8rem; }
-    /* Minimal launch mode: the atmosphere carries the story. */
-    .status, .eyebrow, .intro, .signup, .form-note, .energy-card, .section, footer { display:none !important; }
-    .hero { min-height:calc(100vh - 86px); display:grid; grid-template-columns:1fr; gap:0; padding:0; position:relative; }
-    .hero > div:first-child { position:relative; z-index:2; display:grid; place-items:center; text-align:center; }
-    .hero h1 { margin:0; max-width:none; }
-    .visual { position:absolute; inset:0; min-height:0; pointer-events:none; }
-    .halo { width:min(560px,90vw); }
-    .orbit { width:min(560px,82vw); }
-    .orbit.two { width:min(430px,64vw); }
-    @media (max-width:800px) { .hero { grid-template-columns:1fr; gap:20px; padding-top:42px; } .visual { min-height:400px; order:-1; } .visual .energy-card { transform:rotate(3deg) scale(.86); } .halo { width:380px; } .section-head { display:block; } .section-head p { margin-top:18px; } }
-    @media (max-width:560px) { .wrap { width:min(100% - 32px,1120px); } header { padding-top:20px; } .status { font-size:.66rem; } h1 { font-size:clamp(3.5rem,17vw,5.5rem); } .signup { display:block; background:transparent; border:0; padding:0; } .signup input, .signup button { width:100%; border:1px solid var(--line); border-radius:11px; background:rgba(7,19,18,.62); margin-bottom:9px; } .signup button { background:var(--mint); border-color:var(--mint); } .pillars { grid-template-columns:1fr; } footer { display:block; line-height:2; } }
+    :root{--navy:#071c3d;--blue:#0d3b76;--green:#68bd45;--lime:#b8e85b;--orange:#f26722;--ink:#11233f;--muted:#65748b;--pale:#f3f7fb;--line:#dbe6f0;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.5;background:var(--white)}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topbar{background:var(--navy);color:#d6e5f6;font-size:.78rem}.topbar .container{display:flex;justify-content:space-between;padding:9px 0}.topbar a{color:#fff;font-weight:600}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid rgba(219,230,240,.9)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:30px}.logo{display:flex;align-items:center;gap:11px;font:700 .92rem 'Space Grotesk',sans-serif;letter-spacing:.06em;color:var(--navy)}.logo img{width:48px;height:48px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:27px;font-size:.87rem;font-weight:600;color:#516176}.navlinks a:hover{color:var(--orange)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:7px;background:var(--orange);color:#fff;padding:12px 19px;font-weight:700;transition:.2s}.nav-cta:hover,.button:hover{background:#d94f0e;transform:translateY(-2px)}.menu{display:none;border:0;background:transparent;font-size:1.6rem;color:var(--navy)}
+    .hero{min-height:610px;display:grid;align-items:center;position:relative;overflow:hidden;background:var(--navy);color:#fff}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,28,61,.98) 5%,rgba(7,28,61,.88) 37%,rgba(7,28,61,.2) 78%),url('Images/1.CSPL_Hero_Banner.png') center/cover}.hero .container{position:relative;padding:90px 0}.hero-copy{max-width:650px}.kicker{color:var(--lime);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.hero h1{font:600 clamp(3.3rem,6vw,6rem)/.96 'Space Grotesk',sans-serif;letter-spacing:-.07em;margin:18px 0 24px}.hero h1 span{color:var(--lime)}.hero p{max-width:560px;color:#d7e3f0;font-size:1.12rem;line-height:1.7;margin:0 0 34px}.actions{display:flex;gap:13px;flex-wrap:wrap}.button.secondary{background:transparent;border:1px solid rgba(255,255,255,.45)}.button.secondary:hover{background:#fff;color:var(--navy)}
+    .stats{background:var(--green);color:#fff}.stats .container{display:grid;grid-template-columns:repeat(3,1fr)}.stat{padding:24px 30px;border-right:1px solid rgba(255,255,255,.3)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;font:700 clamp(1.5rem,3vw,2.3rem) 'Space Grotesk',sans-serif}.stat span{font-size:.83rem;opacity:.9}
+    section{padding:100px 0}.section-label{color:var(--orange);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.section-title{font:600 clamp(2.3rem,4vw,3.8rem)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.065em;margin:12px 0 18px;color:var(--navy)}.section-lead{max-width:620px;color:var(--muted);font-size:1.05rem;line-height:1.75}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.about-grid p{color:var(--muted);line-height:1.8}.about-note{border-left:3px solid var(--lime);padding:17px 0 17px 22px;color:var(--navy);font:600 1.18rem/1.5 'Space Grotesk',sans-serif}.about-visual{position:relative;min-height:370px}.about-visual::before{content:"";position:absolute;inset:0 7% 7% 0;border-radius:20px;background:url('Images/1.CSPL_Hero_Banner.png') center/cover}.about-visual::after{content:"";position:absolute;right:0;bottom:0;width:190px;height:190px;border-radius:50%;background:var(--lime);mix-blend-mode:multiply;opacity:.86}
+    .solutions{background:var(--pale)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-head .section-lead{max-width:430px}.solution-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.solution{min-height:260px;padding:27px;border-radius:13px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden;transition:.25s}.solution:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(22,55,91,.1);border-color:#b8d9eb}.solution::after{content:"";position:absolute;right:-22px;bottom:-30px;width:105px;height:105px;border-radius:50%;background:rgba(184,232,91,.25)}.number{color:var(--orange);font:700 2rem 'Space Grotesk',sans-serif}.solution h3{font:600 1.2rem 'Space Grotesk',sans-serif;margin:33px 0 10px;color:var(--navy)}.solution p{font-size:.91rem;color:var(--muted);line-height:1.6;margin:0;max-width:290px}
+    .technology{background:var(--navy);color:#fff}.technology .section-title{color:#fff}.technology .section-lead{color:#b3c7dc}.tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:48px}.tech-list{display:grid;gap:18px}.tech-item{border-top:1px solid rgba(255,255,255,.2);padding:20px 0;display:grid;grid-template-columns:44px 1fr;gap:16px}.tech-item b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--navy);font:700 .83rem 'Space Grotesk',sans-serif}.tech-item h3{margin:0 0 5px;font:600 1.05rem 'Space Grotesk',sans-serif}.tech-item p{margin:0;color:#b3c7dc;font-size:.9rem}.process{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:27px;background:linear-gradient(145deg,rgba(44,86,126,.42),rgba(8,29,62,.6))}.process h3{font:600 1.4rem 'Space Grotesk',sans-serif;margin:0 0 25px}.process-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.process-row span{padding:9px 12px;border:1px solid rgba(184,232,91,.45);border-radius:5px;color:#e8f4de;font-size:.83rem}.process-row i{color:var(--lime);font-style:normal}
+    .projects{background:#fff}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:42px}.project{padding:28px;border:1px solid var(--line);border-radius:13px}.project .place{color:var(--orange);font-size:.77rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.project h3{font:600 1.35rem 'Space Grotesk',sans-serif;margin:10px 0}.project p{color:var(--muted);margin:0;line-height:1.65}.project strong{color:var(--navy)}
+    .contact{background:linear-gradient(110deg,var(--green),#2d8c65);color:#fff}.contact .container{display:flex;align-items:center;justify-content:space-between;gap:45px}.contact h2{font:600 clamp(2.3rem,4vw,4rem)/1 'Space Grotesk',sans-serif;letter-spacing:-.07em;margin:0 0 15px}.contact p{color:#e4f4e8;max-width:540px;margin:0}.contact .button{background:var(--navy)}.contact .button:hover{background:#fff;color:var(--navy)}
+    footer{background:#061a36;color:#b8c8d9;padding:48px 0 22px;font-size:.86rem}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:38px}.footer-logo{color:#fff}.footer-copy{max-width:280px;line-height:1.7}.footer h3{color:#fff;font:600 .9rem 'Space Grotesk',sans-serif;margin:0 0 15px}.footer a{display:block;margin:8px 0}.footer a:hover{color:var(--lime)}.copyright{border-top:1px solid rgba(255,255,255,.15);padding-top:20px;display:flex;justify-content:space-between;gap:20px;font-size:.76rem}
+    @media(max-width:820px){.navlinks{display:none}.menu{display:block}.navlinks.open{display:flex;position:absolute;top:78px;left:0;right:0;background:#fff;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.hero{min-height:570px}.about-grid,.tech-grid{grid-template-columns:1fr;gap:45px}.about-visual{min-height:280px}.solution-grid{grid-template-columns:1fr 1fr}.contact .container{display:block}.contact .button{margin-top:25px}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.container{width:calc(100% - 32px)}.topbar .container{display:block;text-align:center}.topbar .container span{display:none}.nav{height:68px}.navlinks.open{top:68px}.logo{font-size:.72rem}.logo img{width:39px;height:39px}.hero .container{padding:70px 0}.hero h1{font-size:3.4rem}.hero p{font-size:1rem}.stats .container{grid-template-columns:1fr}.stat,.stat:first-child{padding:17px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.3)}section{padding:72px 0}.section-head{display:block}.section-head .section-lead{margin-top:15px}.solution-grid,.project-grid{grid-template-columns:1fr}.tech-grid{gap:30px}.process-row{display:grid;grid-template-columns:1fr}.process-row i{display:none}.footer-grid{grid-template-columns:1fr;gap:25px}.copyright{display:block}.copyright span{display:block;margin-top:5px}.about-visual::after{width:120px;height:120px}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand"><span class="brand-mark"><span>↗</span></span> CROSSFIELDS SYNERGY PVT LTD</div>
-      <div class="status"><i></i> Building what’s next</div>
-    </header>
-
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <div class="eyebrow">Something bright is on the horizon</div>
-          <h1 id="hero-title"><em>Coming</em> Soon</h1>
-          <p class="intro">Crossfields Synergy Pvt Ltd is getting ready to reveal what’s next. Stay close — the wait will be worth it.</p>
-          <form class="signup" id="signup-form">
-            <label class="sr-only" for="email">Email address</label>
-            <input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
-            <button type="submit">Keep me posted</button>
-          </form>
-          <p class="form-note" id="form-note">Be the first to see what’s next.</p>
-        </div>
-        <div class="visual" aria-label="Abstract energy monitoring illustration">
-          <div class="halo"></div><div class="orbit"></div><div class="orbit two"></div><div class="orb-dot"></div><div class="orb-dot two"></div>
-          <div class="energy-card">
-            <div class="card-top"><span>Grid pulse</span><span>Live / 01</span></div>
-            <div class="pulse"><svg viewBox="0 0 330 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 89 H35 L49 88 L64 94 L75 93 L87 42 L97 108 L110 88 H144 L157 87 L168 64 L180 86 H206 L219 89 L231 29 L241 112 L254 88 H292 L306 83 L318 87 L330 86"/></svg></div>
-            <div class="card-reading"><div class="reading">98.4 <small>kWh</small></div><div class="live"><b></b> Optimized</div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="focus-title">
-        <div class="section-head"><h2 id="focus-title">The next chapter is almost ready.</h2><p>Keep an eye on this space. We’re putting the finishing touches on something worth turning on.</p></div>
-        <div class="pillars">
-          <article class="pillar"><div class="icon">✦</div><h3>Stay curious</h3><p>Some things are better revealed at just the right moment.</p></article>
-          <article class="pillar"><div class="icon">⌁</div><h3>Stay connected</h3><p>Sign up above and we’ll let you know when the lights come on.</p></article>
-          <article class="pillar"><div class="icon">☼</div><h3>Stay tuned</h3><p>The future is closer than it looks.</p></article>
-        </div>
-      </section>
-    </main>
-
-    <footer><span>© 2026 Crossfields Synergy Pvt Ltd</span><span>Something bright is coming.</span></footer>
-  </div>
-  <script>
-    const form = document.getElementById('signup-form');
-    const note = document.getElementById('form-note');
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const email = new FormData(form).get('email');
-      if (!email) return;
-      note.textContent = 'You’re on the list — we’ll be in touch soon.';
-      note.style.color = '#b6f36b';
-      form.reset();
-    });
-  </script>
+  <div class="topbar"><div class="container"><span>Engineering Technology. Enabling Progress.</span><a href="mailto:aravind@crossfields.in">aravind@crossfields.in</a></div></div>
+  <header><div class="container nav"><a class="logo" href="#home"><img src="Images/Crossfields Synergy Green Leaf Logo with Tagline.png" alt="Crossfields Synergy logo"><span>CROSSFIELDS SYNERGY PVT LTD</span></a><button class="menu" aria-label="Open menu">☰</button><nav class="navlinks"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#technology">Technology</a><a href="#projects">Projects</a><a class="nav-cta" href="#contact">Contact</a></nav></div></header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-copy"><div class="kicker">Engineering technology · Enabling progress</div><h1>Building the infrastructure of a <span>smarter tomorrow.</span></h1><p>Developing and delivering energy-efficient, industrial and smart infrastructure technologies for a more connected and sustainable world.</p><div class="actions"><a class="button" href="#solutions">Explore our solutions</a><a class="button secondary" href="#contact">Connect with us</a></div></div></div></section>
+    <div class="stats"><div class="container"><div class="stat"><strong>17,703</strong><span>CCMS units</span></div><div class="stat"><strong>25,100</strong><span>LED streetlights</span></div><div class="stat"><strong>3 states</strong><span>Technology delivered at scale</span></div></div></div>
+    <section id="about"><div class="container about-grid"><div><div class="section-label">Who we are</div><h2 class="section-title">Innovation backed by engineering. Engineering backed by execution.</h2><p>Crossfields Synergy is a technology product and engineering company focused on developing, integrating and delivering energy-efficient, industrial and smart infrastructure solutions.</p><p>Established in 2010, we bring together product innovation, system integration and turnkey project execution.</p><div class="about-note">From concept to deployment — research, design, development, integration, execution and maintenance.</div></div><div class="about-visual" aria-label="Smart lighting and solar infrastructure"></div></div></section>
+    <section class="solutions" id="solutions"><div class="container"><div class="section-head"><div><div class="section-label">Products & solutions</div><h2 class="section-title">Practical technology. Real-world impact.</h2></div><p class="section-lead">Our business verticals bring together energy efficiency, connectivity and dependable project execution.</p></div><div class="solution-grid"><article class="solution"><div class="number">01</div><h3>LED Lighting Systems</h3><p>Energy-efficient lighting for public, industrial and commercial infrastructure — including streetlights, floodlights and indoor lighting.</p></article><article class="solution"><div class="number">02</div><h3>Solar LED Lighting</h3><p>Standalone solar-powered lighting solutions for sustainable and decentralized infrastructure.</p></article><article class="solution"><div class="number">03</div><h3>Smart LED Streetlights</h3><p>Connected lighting with individual remote monitoring, metering, dimming and control.</p></article><article class="solution"><div class="number">04</div><h3>Centralized Control & Monitoring</h3><p>Intelligent hardware and software for centralized monitoring, control and management of connected lighting infrastructure.</p></article><article class="solution"><div class="number">05</div><h3>Solar EPC</h3><p>Engineering, procurement and construction for rooftop solar, ground-mount solar, solar farms and solar lighting.</p></article><article class="solution"><div class="number">06</div><h3>Technology & Engineering</h3><p>Product development and industrial innovation focused on energy efficiency and practical applications.</p></article></div></div></section>
+    <section class="technology" id="technology"><div class="container"><div class="section-label">Technology & innovation</div><h2 class="section-title">Engineering the next generation of technologies.</h2><p class="section-lead">We explore, develop and engineer emerging technologies with a focus on energy efficiency, industrial productivity and practical real-world applications.</p><div class="tech-grid"><div class="tech-list"><div class="tech-item"><b>01</b><div><h3>Energy & thermal technologies</h3><p>High-efficiency cooling, cold storage, thermal management and energy-efficient heating.</p></div></div><div class="tech-item"><b>02</b><div><h3>IoT & embedded systems</h3><p>Connected devices, intelligent controllers, electronics and remote monitoring.</p></div></div><div class="tech-item"><b>03</b><div><h3>Advanced materials</h3><p>Emerging materials for thermal management and high-performance industrial applications.</p></div></div><div class="tech-item"><b>04</b><div><h3>Mobility & healthcare</h3><p>Energy-efficient cooling for electric vehicles and intelligent diagnostic technology platforms.</p></div></div></div><div class="process"><h3>From concept to deployment</h3><div class="process-row"><span>Research</span><i>→</i><span>Design</span><i>→</i><span>Development</span><i>→</i><span>Integration</span><i>→</i><span>Execution</span></div></div></div></div></section>
+    <section class="projects" id="projects"><div class="container"><div class="section-label">Projects</div><h2 class="section-title">Proven engineering. Demonstrated execution.</h2><p class="section-lead">Our project experience spans design, manufacturing, supply, installation, commissioning and maintenance of lighting and smart infrastructure systems.</p><div class="project-grid"><article class="project"><div class="place">Andhra Pradesh</div><h3>Large-scale CCMS deployment</h3><p><strong>17,500 CCMS units</strong> across five districts, covering 20,000 villages.</p></article><article class="project"><div class="place">West Bengal</div><h3>Smart street lighting infrastructure</h3><p><strong>21,100 smart LED streetlights</strong> and 203 CCMS units within BMC limits.</p></article><article class="project"><div class="place">Karnataka</div><h3>Municipal LED lighting</h3><p><strong>4,000 LED streetlights</strong> across BBMP limits and various municipalities.</p></article><article class="project"><div class="place">Karnataka</div><h3>Government infrastructure projects</h3><p>Construction and lighting of government hostels across various villages.</p></article></div></div></section>
+    <section class="contact" id="contact"><div class="container"><div><h2>Let’s build what’s next.</h2><p>Connect with us for technology solutions, infrastructure projects and strategic collaborations.</p></div><a class="button" href="mailto:aravind@crossfields.in">Get in touch</a></div></section>
+  </main>
+  <footer><div class="container"><div class="footer-grid"><div><a class="logo footer-logo" href="#home"><img src="Images/Crossfields Synergy Green Leaf Logo with Tagline.png" alt="Crossfields Synergy logo"><span>CROSSFIELDS SYNERGY PVT LTD</span></a><p class="footer-copy">Engineering Technology. Enabling Progress.</p></div><div><h3>Company</h3><a href="#about">About Us</a><a href="#technology">Technology & Innovation</a><a href="#projects">Projects</a></div><div><h3>Solutions</h3><a href="#solutions">LED Lighting</a><a href="#solutions">Solar Lighting</a><a href="#solutions">Smart Infrastructure</a><a href="#solutions">Solar EPC</a></div></div><div class="copyright"><span>Bengaluru, Karnataka, India · aravind@crossfields.in</span><span>© 2026 Crossfields Synergy Private Limited.</span></div></div></footer>
+  <script>const menu=document.querySelector('.menu');const links=document.querySelector('.navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
 </body>
 </html>
