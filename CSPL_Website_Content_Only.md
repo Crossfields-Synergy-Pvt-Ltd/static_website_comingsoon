@@ -236,6 +236,8 @@ Construction and lighting of government hostels across various villages.
 - Karnataka Rural Building Centre (KRBC)
 - Karnataka Rural Infrastructure Development Limited (KRIDL)
 
+*To name a few…*
+
 ## Contact Us
 
 ### Let's build what's next.
