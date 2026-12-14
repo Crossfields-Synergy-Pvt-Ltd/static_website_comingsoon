@@ -32,9 +32,9 @@ Lighting · Smart Infrastructure · Solar EPC · Project Execution
 
 - **2010** — Established
 - **12+** — Technology & Product Platforms
-- **17,703** — CCMS Units
-- **25,100** — LED Streetlights
-- **3 States** — Project Footprint
+- **18,000+** — CCMS Units Deployed
+- **600,000+** — LED Lights Deployed
+- **10+ States** — Project Footprint
 - **R&D** — Technology & Intellectual Property Development
 
 ## About Us
@@ -185,13 +185,9 @@ Standalone solar-powered lighting solutions for sustainable and decentralized in
 - Solar Home Lighting
 - Integrated Solar Lighting Systems
 
-#### Smart LED Streetlights
+#### Smart LED Streetlights & CCMS
 
-Connected lighting systems with individual remote monitoring, metering, dimming and control.
-
-#### Centralized Control & Monitoring Systems (CCMS)
-
-Intelligent hardware and software for centralized monitoring, control and management of connected lighting and infrastructure assets.
+Connected lighting systems with individual remote monitoring, metering, dimming and control through intelligent centralized monitoring infrastructure.
 
 #### Solar EPC
 
@@ -213,6 +209,8 @@ End-to-end project delivery encompassing engineering, manufacturing, supply, ins
 Our project experience reflects our ability to translate engineering capabilities into large-scale infrastructure deployment.
 
 #### Andhra Pradesh — Large-Scale CCMS Deployment
+
+![Smart Lighting Across Andhra Pradesh](Images/Smart%20Lighting%20Across%20Andhra%20Pradesh.png)
 
 17,500 CCMS units across five districts, covering 20,000 villages.
 
