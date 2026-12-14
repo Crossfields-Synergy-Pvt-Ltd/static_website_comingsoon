@@ -2,6 +2,13 @@
 
 **Engineering Technology. Enabling Progress.**
 
+## Website image assets
+
+- `Images/Crossfields Synergy Green Leaf Logo with Tagline.png` — company logo
+- `Images/1.CSPL_Hero_Banner.png` — hero and infrastructure visual
+- `Images/Sustainable City at Sunset.png` — About section visual
+- `Images/Smart Lighting Across Andhra Pradesh.png` — Andhra Pradesh project visual
+
 ## Navigation
 
 Home | About | Technology & Innovation | Energy & Infrastructure | Projects | Contact
