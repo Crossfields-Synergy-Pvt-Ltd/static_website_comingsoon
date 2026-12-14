@@ -114,11 +114,11 @@ Retrofit air purification technology designed for existing HVAC and ventilation 
 
 *Prototype Developed*
 
-#### iShower Technology
+#### Advanced Thermal Materials Platform (Carbon Aerogel & Carbon Nanotubes)
 
-Intelligent valve and motor control platform for water management, industrial automation and smart infrastructure.
+Advanced material technologies for high-performance thermal and industrial applications.
 
-*Patent Published / Patent Pending*
+*R&D Platform*
 
 #### Eco-Block
 
@@ -126,11 +126,11 @@ Non-invasive, AI-powered vascular diagnostic technology platform.
 
 *Medical Technology Platform / Patent Pending*
 
-#### Bharat Productivity Stack
+#### Ohmic Heating Platform
 
-Indigenous digital productivity ecosystem for manufacturing, enterprise and government applications.
+Rapid, energy-efficient volumetric heating technology.
 
-*Platform Concept*
+*Concept Stage*
 
 ### Technology & Intellectual Property Portfolio
 
