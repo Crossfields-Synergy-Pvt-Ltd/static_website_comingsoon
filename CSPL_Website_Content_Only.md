@@ -1,164 +1,250 @@
-# Crossfields Synergy Pvt Ltd
+# CROSSFIELDS SYNERGY PVT LTD
 
-## Current website content
+**Engineering Technology. Enabling Progress.**
 
 ## Navigation
 
-- About
-- Solutions
-- Technology
-- Projects
-- Contact
-
-## Header
-
-**CROSSFIELDS SYNERGY PVT LTD**
-
-Engineering Technology. Enabling Progress.  
-[aravind@crossfields.in](mailto:aravind@crossfields.in)
+Home | About | Technology & Innovation | Energy & Infrastructure | Projects | Contact
 
 ## Home
 
-### Hero
+### Innovating Technologies. Delivering Solutions.
 
-#### Engineering technology · Enabling progress
+We develop innovative products and technologies, engineer intelligent solutions and execute energy and infrastructure projects.
 
-# Building the infrastructure of a smarter tomorrow.
+**Explore Our Innovations | Explore Our Solutions**
 
-Developing and delivering energy-efficient, industrial and smart infrastructure technologies for a more connected and sustainable world.
+### Our Business Verticals
 
-**Calls to action:** Explore our solutions · Connect with us
+#### Technology & Product Innovation
 
-### Technology delivered at scale
+Developing emerging technologies, intellectual property and innovative products for real-world applications.
 
-- **17,703** — CCMS units
-- **25,100** — LED streetlights
-- **3 states** — Technology delivered at scale
+Research · Product Development · Engineering · Commercialization
 
-## About
+#### Energy & Infrastructure Solutions
+
+Delivering energy-efficient lighting, intelligent infrastructure and renewable energy solutions through turnkey project execution.
+
+Lighting · Smart Infrastructure · Solar EPC · Project Execution
+
+### Innovation & Impact
+
+- **2010** — Established
+- **12+** — Technology & Product Platforms
+- **17,703** — CCMS Units
+- **25,100** — LED Streetlights
+- **3 States** — Project Footprint
+- **R&D** — Technology & Intellectual Property Development
+
+## About Us
 
 ### Innovation backed by engineering. Engineering backed by execution.
 
-Crossfields Synergy is a technology product and engineering company focused on developing, integrating and delivering energy-efficient, industrial and smart infrastructure solutions.
+Crossfields Synergy Private Limited is a technology product and engineering company with capabilities spanning innovation, product development, commercialization and turnkey project execution.
 
-Established in 2010, we bring together product innovation, system integration and turnkey project execution.
+Established in 2010, we operate across two complementary business verticals — Technology & Product Innovation and Energy & Infrastructure Solutions.
 
-> From concept to deployment — research, design, development, integration, execution and maintenance.
+We bring together research, engineering and execution to transform ideas into practical, scalable solutions.
 
-### About image
+**From innovation to commercialization. From concept to deployment.**
 
-`Images/Sustainable City at Sunset.png`
+### Our Capabilities
 
-## Products & Solutions
+- Research & Development
+- Product Design & Engineering
+- Technology Development
+- System Integration
+- Commercialization
+- Manufacturing
+- Project Execution
+- Operation & Maintenance
 
-### Practical technology. Real-world impact.
+## Technology & Product Innovation
 
-Our business verticals bring together energy efficiency, connectivity and dependable project execution.
+### Engineering ideas into products.
 
-### LED Lighting Systems
+We develop innovative products and technology platforms across diverse domains, addressing real-world challenges through research, engineering and intellectual property development.
 
-Energy-efficient lighting for public, industrial and commercial infrastructure — including streetlights, floodlights and indoor lighting.
+Our focus extends from concept and prototype development to technology validation and commercialization.
 
-### Solar LED Lighting
+### Technology Domains
 
-Standalone solar-powered lighting solutions for sustainable and decentralized infrastructure.
+#### Energy & Thermal Technologies
 
-### Smart LED Streetlights
+High-efficiency cooling, refrigeration, cold storage, air purification, thermal management and energy-efficient heating.
 
-Connected lighting with individual remote monitoring, metering, dimming and control.
+#### IoT, Electronics & Embedded Systems
 
-### Centralized Control & Monitoring
+Connected devices, intelligent controllers, motor control, electronics and remote monitoring technologies.
 
-Intelligent hardware and software for centralized monitoring, control and management of connected lighting infrastructure.
+#### Industrial & Digital Technologies
 
-### Solar EPC
+Industrial automation, digital transformation, Industry 4.0, manufacturing intelligence and productivity platforms.
 
-Engineering, procurement and construction for rooftop solar, ground-mount solar, solar farms and solar lighting.
+#### Advanced Materials
 
-### Technology & Engineering
+Emerging material technologies for thermal management, energy storage and high-performance industrial applications.
 
-Product development and industrial innovation focused on energy efficiency and practical applications.
+#### Mobility Technologies
 
-## Technology & Innovation
+Energy-efficient cooling and thermal management technologies for electric and speciality vehicles.
 
-### Engineering the next generation of technologies.
+#### Healthcare Technologies
 
-We explore, develop and engineer emerging technologies with a focus on energy efficiency, industrial productivity and practical real-world applications.
+Intelligent, non-invasive diagnostic and healthcare technology platforms under development.
 
-### Energy & thermal technologies
+### Featured Innovations
 
-High-efficiency cooling, cold storage, thermal management and energy-efficient heating.
+#### Hi-Kool
 
-### IoT & embedded systems
+Ultra-efficient air conditioning technology for residential and commercial applications.
 
-Connected devices, intelligent controllers, electronics and remote monitoring.
+*Prototype Developed & Tested*
 
-### Advanced materials
+#### SEECS
 
-Emerging materials for thermal management and high-performance industrial applications.
+Solar Earth Economical Cold Storage — affordable cold storage technology utilizing stable sub-surface temperatures.
 
-### Mobility & healthcare
+*Patent / Technology Platform*
 
-Energy-efficient cooling for electric vehicles and intelligent diagnostic technology platforms.
+#### Heavenly Air
 
-### From concept to deployment
+Retrofit air purification technology designed for existing HVAC and ventilation systems.
 
-The technology list ends with the “From concept to deployment” heading. The detailed process steps were removed from the current website design.
+*Prototype Developed*
+
+#### iShower Technology
+
+Intelligent valve and motor control platform for water management, industrial automation and smart infrastructure.
+
+*Patent Published / Patent Pending*
+
+#### Eco-Block
+
+Non-invasive, AI-powered vascular diagnostic technology platform.
+
+*Medical Technology Platform / Patent Pending*
+
+#### Bharat Productivity Stack
+
+Indigenous digital productivity ecosystem for manufacturing, enterprise and government applications.
+
+*Platform Concept*
 
 ### Technology & Intellectual Property Portfolio
 
-The portfolio is collapsed by default and can be expanded to view the full table.
-
-| Sl. No. | Technology / Platform | Current Status | Primary Application | Remarks |
+| Sl. No. | Technology / Platform | Current Status | Primary Application | Description |
 |---:|---|---|---|---|
 | 1 | Ultra Efficient Air Conditioning (Hi-Kool) | Prototype Developed & Tested | Residential & Commercial Cooling | High-efficiency air conditioning platform; prototype evaluated at CPRI & IIT Madras. |
-| 2 | Affordable 0.5 Ton AC for Bharat | Product Concept | Low-income households, small businesses | Low-cost, low-power air conditioner derived from the Ultra Efficient AC platform. |
-| 3 | SEECS (Solar Earth Economical Cold Storage) | Patent / Technology Platform | Farm-level fruit & vegetable storage | Underground low-cost cold storage utilizing stable sub-surface temperatures. |
-| 4 | Portable Cold Storage | Product Concept | Fisheries, medical logistics, cold chain | Portable sub-zero storage solution for temperature-sensitive applications. |
-| 5 | Refrigerated Push Cart | Product Concept | Street vendors & rural entrepreneurship | Portable refrigerated vending platform; can integrate EV mobility and women entrepreneurship models. |
-| 6 | Heavenly Air | Prototype Developed | Indoor Air Quality | Retrofit air purification system designed to integrate with existing HVAC and ventilation systems. |
-| 7 | Smart Valve & Motor Control Platform (iShower Technology) | Patent Published / Patent Pending | Water management, Oil & Gas, Process Industries, Smart Buildings | Core IP is an intelligent motorized valve-control platform applicable far beyond smart showers, including industrial valve automation. |
-| 8 | Eco-Block | Medical Technology Platform, Patent Pending | Portable Occlusion Detection Product | A portable, non-invasive AI-powered device that detects vascular occlusions by combining acoustic and mechanical blood-flow signals with digital signal processing. |
-| 9 | Bharat Productivity Stack | Platform Concept | Government & Industrial Digital Infrastructure | Indigenous digital productivity ecosystem for manufacturing, enterprise, and government applications. |
-| 10 | Ohmic Heating Platform | Concept Stage | Food Processing & Industrial Heating | Rapid, energy-efficient volumetric heating technology with applications across food and industrial processing. |
-| 11 | Advanced Thermal Materials Platform (Carbon Aerogel & Carbon Nanotubes) | R&D Platform | Thermal insulation, energy storage, aerospace, cooling systems | Next-generation material platform for advanced thermal management and high-performance industrial applications. |
-| 12 | Vehicle High-Efficiency Electric Air Conditioning | Patent / Technology Platform | Electric Vehicles & Specialty Vehicles | Energy-efficient electric compressor-based air conditioning for mobility applications. |
+| 2 | Affordable 0.5 Ton AC for Bharat | Product Concept | Affordable Residential & Commercial Cooling | Low-cost, low-power air conditioner derived from the ultra-efficient AC platform. |
+| 3 | SEECS (Solar Earth Economical Cold Storage) | Patent / Technology Platform | Agricultural Cold Storage | Affordable underground cold storage utilizing stable sub-surface temperatures. |
+| 4 | Portable Cold Storage | Product Concept | Fisheries, Medical Logistics & Cold Chain | Portable sub-zero storage for temperature-sensitive applications. |
+| 5 | Refrigerated Push Cart | Product Concept | Street Vendors & Rural Entrepreneurship | Portable refrigerated vending platform with potential EV mobility integration. |
+| 6 | Heavenly Air | Prototype Developed | Indoor Air Quality | Retrofit air purification system for existing HVAC and ventilation systems. |
+| 7 | Smart Valve & Motor Control Platform (iShower Technology) | Patent Published / Patent Pending | Water Management, Oil & Gas, Process Industries & Smart Buildings | Intelligent motorized valve control platform for residential and industrial applications. |
+| 8 | Eco-Block | Medical Technology Platform / Patent Pending | Vascular Occlusion Detection | Non-invasive, AI-powered diagnostic technology combining acoustic and mechanical blood-flow signals with digital signal processing. |
+| 9 | Bharat Productivity Stack | Platform Concept | Government & Industrial Digital Infrastructure | Indigenous digital productivity ecosystem for manufacturing, enterprise and government applications. |
+| 10 | Ohmic Heating Platform | Concept Stage | Food Processing & Industrial Heating | Rapid, energy-efficient volumetric heating technology. |
+| 11 | Advanced Thermal Materials Platform (Carbon Aerogel & Carbon Nanotubes) | R&D Platform | Thermal Management, Energy Storage & Aerospace | Advanced material technologies for high-performance thermal and industrial applications. |
+| 12 | Vehicle High-Efficiency Electric Air Conditioning | Patent / Technology Platform | Electric & Speciality Vehicles | Energy-efficient electric compressor-based air conditioning for mobility applications. |
 
 *To name a few…*
 
-### Collaboration
+### Innovate. Collaborate. Commercialize.
 
-Our technology portfolio spans research, intellectual property, product concepts and prototype development. We welcome opportunities for technology collaboration, co-development and commercialization.
+Our technology portfolio spans research, intellectual property, product concepts and prototype development.
+
+We welcome strategic partnerships in technology development, product engineering, co-development and commercialization.
+
+**Explore Technology Partnerships**
+
+## Energy & Infrastructure Solutions
+
+### Engineering solutions. Delivering at scale.
+
+We deliver energy-efficient lighting, intelligent infrastructure and renewable energy solutions, backed by engineering expertise and turnkey project execution capabilities.
+
+### Products & Solutions
+
+#### LED Lighting Systems
+
+Energy-efficient lighting for public, industrial and commercial infrastructure.
+
+- LED Streetlights
+- LED Floodlights
+- Bay Lights
+- Indoor Lighting
+- Speciality Lighting
+
+#### Solar LED Lighting
+
+Standalone solar-powered lighting solutions for sustainable and decentralized infrastructure.
+
+- Solar LED Streetlights
+- Solar Home Lighting
+- Integrated Solar Lighting Systems
+
+#### Smart LED Streetlights
+
+Connected lighting systems with individual remote monitoring, metering, dimming and control.
+
+#### Centralized Control & Monitoring Systems (CCMS)
+
+Intelligent hardware and software for centralized monitoring, control and management of connected lighting and infrastructure assets.
+
+#### Solar EPC
+
+Engineering, procurement and construction of renewable energy infrastructure.
+
+- Rooftop Solar
+- Ground-Mounted Solar
+- Solar Farms
+- Solar Lighting
+
+#### Turnkey Project Execution
+
+End-to-end project delivery encompassing engineering, manufacturing, supply, installation, commissioning and maintenance.
 
 ## Projects
 
 ### Proven engineering. Demonstrated execution.
 
-Our project experience spans design, manufacturing, supply, installation, commissioning and maintenance of lighting and smart infrastructure systems.
+Our project experience reflects our ability to translate engineering capabilities into large-scale infrastructure deployment.
 
-*To name a few…*
+#### Andhra Pradesh — Large-Scale CCMS Deployment
 
-### Andhra Pradesh — Large-scale CCMS deployment
+17,500 CCMS units across five districts, covering 20,000 villages.
 
-**17,500 CCMS units** across five districts, covering 20,000 villages.
+#### West Bengal — Smart Street Lighting Infrastructure
 
-### West Bengal — Smart street lighting infrastructure
+21,100 smart LED streetlights and 203 CCMS units within BMC limits.
 
-**21,100 smart LED streetlights** and 203 CCMS units within BMC limits.
+#### Karnataka — Municipal LED Lighting
 
-### Karnataka — Municipal LED lighting
+4,000 LED streetlights across BBMP limits and various municipalities.
 
-**4,000 LED streetlights** across BBMP limits and various municipalities.
-
-### Karnataka — Government infrastructure projects
+#### Karnataka — Government Infrastructure Projects
 
 Construction and lighting of government hostels across various villages.
 
-## Contact
+*To name a few…*
 
-### Let’s build what’s next.
+### Organizations We Have Worked With
 
-Connect with us for technology solutions, infrastructure projects and strategic collaborations.
+- Energy Efficiency Services Limited (EESL)
+- ITI Limited
+- Recap Ventures Private Limited
+- Karnataka Rural Building Centre (KRBC)
+- Karnataka Rural Infrastructure Development Limited (KRIDL)
+
+## Contact Us
+
+### Let's build what's next.
+
+Connect with us for technology development, product enquiries, infrastructure projects and strategic collaborations.
+
+**Innovation Partnerships | Product Enquiries | Project Requirements | Business Collaborations**
 
 **Get in touch:** [aravind@crossfields.in](mailto:aravind@crossfields.in)
 
@@ -176,10 +262,6 @@ Connect with us for technology solutions, infrastructure projects and strategic 
 - Nature of enquiry
 - Message
 
-### Enquiry types
-
-Products & Solutions · Project Requirements · Technology Collaboration · Business Partnership · General Enquiry
-
 ### Enquiry emails
 
 1. [aravind@crossfields.in](mailto:aravind@crossfields.in)
@@ -193,18 +275,12 @@ Engineering Technology. Enabling Progress.
 
 ### Company
 
-- About Us
-- Technology & Innovation
-- Projects
-- Contact
+About Us | Technology & Innovation | Projects | Contact
 
 ### Solutions
 
-- LED Lighting
-- Solar Lighting
-- Smart Infrastructure
-- Solar EPC
+LED Lighting | Solar Lighting | Smart Infrastructure | Solar EPC
 
-Bengaluru, Karnataka, India · [aravind@crossfields.in](mailto:aravind@crossfields.in)
+Bengaluru, Karnataka, India | [aravind@crossfields.in](mailto:aravind@crossfields.in)
 
 © 2026 Crossfields Synergy Private Limited.
